@@ -1,0 +1,132 @@
+/* hero section - name, info, img-fon */
+
+/* **   375   ** */
+.hero {
+  height: 840px;
+  display: flex;
+  flex-direction: column; /* ділимо вертикально */
+
+  background-color: #576F35;
+  opacity: 1;
+}
+
+.hero-text {
+  flex: 1; /* половина */
+  padding: 100px 20px 40px 20px;
+}
+
+.hero-fon {
+  flex: 1; /* половина */
+  background-image: url("../img/hero/mob-hero1xi.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+.hero-title {
+    font-family: Arial;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 52px;
+    line-height: 52px;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #FBFBFB;
+    margin-bottom: 20px;
+}
+
+.hero-info {
+    font-family: Arial;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #FBFBFB;
+}
+
+@media screen and (min-width: 768px) {
+  .hero {
+    height: 924px;
+  }
+
+  .hero-text {
+    padding: 120px 32px 52px 32px ;
+  }
+
+  .hero-fon {
+    background-image: url("../img/hero/tablet-hero1x.jpg");
+  }
+
+
+  .hero-title {
+      font-size: 76px;
+      line-height: 76px;
+  }
+
+  /* leading-trim: NONE; */
+
+
+
+
+  .hero-info {
+      font-size: 16px;
+  }
+  /* leading-trim: NONE; */
+
+}
+
+@media screen and (min-width: 1280px) {
+  .hero {
+    height: 840px;
+    display: flex;
+    flex-direction: row; /* ділимо горизонтально */
+
+    background-color: #576F35;
+    opacity: 1;
+  }
+
+  .hero-text {
+    padding: 232px 36px 52px 100px;
+  }
+
+  .hero-fon {
+    background-image: url("../img/hero/desk-hero1x.jpg");
+  }
+
+
+  .hero-title {
+      font-family: Inter Tight;
+      font-weight: 600;
+      font-style: SemiBold;
+      font-size: 52px;
+      line-height: 52px;
+      letter-spacing: -1.5%;
+      vertical-align: middle;
+      text-transform: uppercase;
+      color: #FBFBFB;
+      margin-bottom: 20px;
+  }
+
+  .hero-info {
+      font-family: Inter Tight;
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      color: #FBFBFB;
+      margin-bottom: 40px;
+  }
+}
+
+/* "Верстка адаптивна, окрім мобільних пристроїв. Точки перелому:
+   - mobile: верстка гумова від 320px, стає адаптивною з 375px;
+   - tablet: з 768px;
+   - desktop: з 1280px " */
+
+

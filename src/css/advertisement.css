@@ -1,0 +1,28 @@
+.advertisement {
+  height: 472px;
+}
+
+.adv-cont {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 108%;
+  letter-spacing: -0.01em;
+  background-color: #FBFBFB;
+}
+.adv-dis {
+  border: 1px solid #000;
+  border-radius: 12px;
+  width: 335px;
+  height: 102px;
+  color: #FBFBFB;
+  background-color: #576F35;
+}
+
+
+.adv-info {
+  color: #141414;
+}
+
+/* font-family: var(--font-family);
+text-transform: uppercase;
+color: var(--white); */
